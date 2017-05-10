@@ -3,7 +3,7 @@ tema:
 Salão de Beleza:
 
 caso de uso:
-<img src="https://drive.google.com/file/d/0B4ycGbpe6yFza3Z0ZExvOFNsbXc/view?usp=sharing" type="image/jpg"/>
+<img src="[caso de uso](https://drive.google.com/file/d/0B4ycGbpe6yFza3Z0ZExvOFNsbXc/view?usp=sharing)" type="image/jpg"/>
 
 diagrama de classes:
 
