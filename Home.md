@@ -1,2 +1,10 @@
-Welcome to the programacao-02-projeto wiki!
-Caso de Uso do Projeto Salão De Beleza:
+Pprojeto java.
+tema:
+Salão de Beleza:
+
+caso de uso:
+https://drive.google.com/file/d/0B4ycGbpe6yFza3Z0ZExvOFNsbXc/view?usp=sharing
+
+diagrama de classes:
+
+https://drive.google.com/file/d/0B4ycGbpe6yFzRjNhWjBfdm1fQVE/view?usp=sharing
