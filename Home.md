@@ -1,6 +1,6 @@
 # <h1>PROJETO DE PROGRAMAÇÃO DE SISTEMAS 2:</h1>
 <h2>INTEGRANTES:</h2> 
-<h3>RODRIGO ESTEVAN NYARI VERGARA 31623913 3°F</h3>
+<h3>Rodrigo Estevan Nyari Vergara 31623913 3°F</h3>
 <h3>John Lennon Cavalcante de Sousa 31324673 3°F</h3>
 <h2>TEMA: Salão De Beleza.</h2>
 
